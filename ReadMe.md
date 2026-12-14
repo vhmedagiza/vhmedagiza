@@ -2,7 +2,7 @@
 
 I build machine learning models and interactive dashboards. I study IoT and Big Data Analytics at Menoufia National University and explain computer science in Egyptian Arabic.
 
-[Portfolio](https://vhmedagiza.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/vhmed-agiza/)
+[Portfolio](https://vhmedagiza.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/vhmedagiza/)
 
 ## Selected work
 
